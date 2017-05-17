@@ -3,7 +3,7 @@ The streamsx.objectstorage toolkit supports the following Object Storage service
 [[images/COS.png]]
 [[images/Object Storage.png]]
 
-This guide describes the steps for the Object Storage service.
+This guide describes the steps for the [Object Storage](https://console.ng.bluemix.net/docs/services/ObjectStorage/os_works_public.html) service.
 Select the service, choose "Free" as pricing plan and create it.
 
 When the service is created, you need to create the service credentials.
