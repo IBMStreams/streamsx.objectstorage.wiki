@@ -13,3 +13,5 @@ Upload the application bundle file `com.ibm.streamsx.objectstorage.swift.sample.
 5. After the operators start up, they will show a green circle in the Streams graph view. If not, resubmit and verify your submission time values.
 
 In the Streaming Analytics service, go to the Log Viewer and Click on the PE's Console Log to view output.
+
+[[images/logviewer.png]]
