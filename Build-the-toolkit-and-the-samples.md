@@ -34,6 +34,6 @@ Run the following command in the `streamsx.objectstorage` directory:
 
 # Build the samples
 
-Run the following command in the `streamsx.objectstorage` directory:
+Run the following command in the `streamsx.objectstorage` directory to build all projects in the `samples` directory:
 
     ant build-all-samples
