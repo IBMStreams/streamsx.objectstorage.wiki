@@ -4,7 +4,7 @@
 
    [[images/streams-submit-job.png]]
 
-Upload the application bundle file `com.ibm.streamsx.objectstorage.swift.sample.Main.sab` from your file system.
+Upload the application bundle file `com.ibm.streamsx.objectstorage.swift.sample.Main.sab` from your file system (`com.ibm.streamsx.objectstorage.swift.sample/output` directory)
 
 4. Enter the submission parameters `ObjectStorage-ProjectId`, `ObjectStorage-UserId` and `ObjectStorage-Password` with the values from the Service Credentials and submit.
 
