@@ -10,7 +10,7 @@ When the service is created, you need to create the service credentials.
 
 [[images/Credentials.png]]
 
-The sample application of the toolkit (com.ibm.streamsx.objectstorage.swift.sample) has the following submission time parameters that needs to be set with the credentials marked in red.
+The sample application of the toolkit (**com.ibm.streamsx.objectstorage.swift.sample**) has the following submission time parameters that needs to be set with the credentials marked in red.
 
 * ObjectStorage-ProjectId
 * ObjectStorage-UserId
