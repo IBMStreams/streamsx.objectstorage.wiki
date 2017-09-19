@@ -18,6 +18,10 @@ Provide parquet storage format support for Object Storage sink operator.
 
 * The enhanced Object Storage sink will allow Streaming Pipelines/Streams applications to create parquet storage format objects in a simple way, using different rolling policies (size, time, number of tuples per object).
 
+* The enhanced Object Storage sink will support partitioning capabilities (for s3 compliant Object Storages only)
+
+* For partitioning, the operator will receive a list of attribute specifying partition column names and values. 
+
 ```
 param (related to Parquet enhancements)
     // Specifies the storage format. Possible values are: raw/parquet. The default is raw, i.e. the data is stored in the same format as received. 
@@ -43,6 +47,15 @@ param (related to Parquet enhancements)
 
     // Specifies parquet writer version. The default is version 1. 
     parquetWriterVersion :"v1";
+
+    // Specifies the list of attributes to be used for partition column values
+    partitionValueAttrName: "region","customerId";
+
+    // Specifies the list of keys to be used for partitioning column names
+    partitionKeyNames : "regionName","cId";
+
+    // Avoid writing of attributes used as partition columns in data files
+    skipPartitionAttrs : true;
 
 
 ```
